@@ -10,9 +10,9 @@ SetPackageInfo( rec(
 
 PackageName := "HeckeCategories",
 Subtitle := "Categorification of Hecke algebras",
-Version := "2026.05-01",
+Version := "2026.12-01",
 
-Date := "2026-05-10",
+Date := "2026-12-14",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -104,7 +104,7 @@ Dependencies := rec(
   GAP := ">= 4.13.0",
   NeededOtherPackages := [
                 [ "RingsForHomalg", ">= 2023.02-02" ],
-                [ "CAP", ">= 2026.04-01" ],
+                [ "CAP", ">= 2026.12-17" ],
                 [ "MonoidalCategories", ">= 2026.05-01" ],
                 [ "FreydCategoriesForCAP", ">= 2026.04-01" ],
                 ],
